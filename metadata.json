@@ -1,0 +1,10 @@
+{
+  "name": "RDU Hero",
+  "description": "AR Game: RDU Hero - ปราบเชื้อดื้อยา (Rational Drug Use)",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
